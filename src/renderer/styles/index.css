@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: theme('fontFamily.sans');
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: theme('colors.neutral.text');
+    background-color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  /* Focus ring for keyboard nav */
+  *:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #0f172a, 0 0 0 4px theme('colors.primary');
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  [role="tab"]:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #0f172a, 0 0 0 4px theme('colors.primary');
+  }
+}
